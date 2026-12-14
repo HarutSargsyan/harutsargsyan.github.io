@@ -81,7 +81,7 @@ export const portfolioData: PortfolioData = {
     tagline: "",
   },
   socials: [
-    { label: "Email", url: "harutsargsyan2027@u.northwestern.edu", icon: "email" },
+    { label: "Email", url: "mailto:harutsargsyan2027@u.northwestern.edu", icon: "email" },
     { label: "GitHub", url: "https://github.com/HarutSargsyan", icon: "github" },
     {
       label: "LinkedIn",
@@ -92,7 +92,7 @@ export const portfolioData: PortfolioData = {
   education: [
     {
       school: "Northwestern University",
-      degree: "Bachelor of Science in Computer Science",
+      degree: "Combined BS/MS in Computer Science (expected June 2027)",
       logo: northwesternLogo,
       details:
         "Relevant Coursework: Database Systems, Scalable Software Architecture, Programming Languages, Parallel Computing, Operating Systems, Computer Networking, Stochastic Processes",
